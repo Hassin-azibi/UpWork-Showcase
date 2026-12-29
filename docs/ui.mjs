@@ -29,7 +29,7 @@ async function render(){
  if(demo){
    $('select').value=role
    $('select').onchange=e=>{role=e.target.value;id=0;render()}
- }else $('#identity button').onclick=async()=>{await fetch('/logout',{method:'POST'});location.replace('/')}
+ }else $('#identity button').onclick=async()=>{await fetch('/logout',{method:'POST'});location.replace('/signed-out')}
  const flagged=queue.filter(x=>x.flag).length
  const [headline,sub]={
    review:['Review desk','Find risky promises and check the policy behind each reply.'],
