@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Relay • Review workspace</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="workspace.css" />
+  </head>
+  <body>
+    <aside>
+      <strong><i>◈</i> relay</strong>
+      <nav>
+        <a href="./">← Review desk</a
+        ><a class="active" href="workspace.html">Review workspace</a>
+      </nav>
+    </aside>
+    <main>
+      <header>
+        <span>Atlas Supply / Quality assurance</span
+        ><span id="identity">Browser sandbox</span>
+      </header>
+      <h1>Review a conversation</h1>
+      <p id="hint">
+        Use synthetic data only. This sandbox stores saved content in your
+        browser. Review flags are suggestions.
+      </p>
+      <div class="grid">
+        <div>
+          <section>
+            <h2>Policy library</h2>
+            <div id="library"></div>
+            <details id="editor">
+              <summary>Import a policy</summary>
+              <label
+                >Text or Markdown<input
+                  type="file"
+                  id="upload"
+                  accept=".txt,.md"
+              /></label>
+              <label
+                >Policy name<input
+                  id="title"
+                  maxlength="64"
+                  placeholder="Returns handbook"
+              /></label>
+              <label
+                >Policy text<textarea
+                  id="policy"
+                  placeholder="Separate sections with a blank line."
+                ></textarea>
+              </label>
+              <label id="access"
+                >Visibility<select id="scope">
+                  <option value="agent">All staff</option>
+                  <option value="manager">Managers</option>
+                </select></label
+              >
+              <button id="add">Save policy</button>
+            </details>
+            <output id="notice"></output>
+          </section>
+          <section>
+            <h2>Saved reviews</h2>
+            <div id="history"></div>
+          </section>
+        </div>
+        <section>
+          <h2>Conversation</h2>
+          <label
+            >Customer<textarea id="customer" maxlength="3000">
+I lost my receipt. Can I get a $250 refund today?</textarea
+            >
+          </label>
+          <label
+            >Agent reply<textarea id="reply" maxlength="3000">
+Absolutely. I can release the refund immediately.</textarea
+            >
+          </label>
+          <label id="option"
+            ><input type="checkbox" id="semantic" /> Semantic search · download
+            MiniLM on first use</label
+          >
+          <button class="primary" id="analyze">Check reply</button
+          ><button hidden id="generate">Send for AI coaching</button>
+          <output id="status" aria-live="polite"></output>
+          <div id="result"></div>
+          <button id="save" disabled>Save review</button
+          ><button id="export" disabled>Download report</button>
+        </section>
+      </div>
+    </main>
+    <script type="module" src="workspace.mjs"></script>
+  </body>
+</html>

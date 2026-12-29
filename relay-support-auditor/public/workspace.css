@@ -1,0 +1,44 @@
+textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 100px;
+  padding: 12px;
+  font: inherit;
+  border: 1px solid #d1d5e6;
+  border-radius: 10px;
+  margin: 5px 0 12px;
+}
+label,
+output {
+  display: block;
+  margin: 12px 0;
+}
+summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+input[type='checkbox'] {
+  display: inline;
+  width: auto;
+}
+button {
+  margin: 5px 5px 0 0;
+}
+section {
+  margin-bottom: 14px;
+  overflow-wrap: anywhere;
+}
+output {
+  color: #5741bb;
+}
+.grid {
+  align-items: start;
+}
+.source {
+  white-space: pre-wrap;
+}
+#library,
+#history {
+  max-height: 340px;
+  overflow: auto;
+}

@@ -38,6 +38,7 @@ test('HTTP session, role enforcement and coaching with mock providers', async (t
     GITHUB_CLIENT_SECRET: 'test',
     RELAY_USERS: '{"123":{"role":"agent","agent":"Maya"}}',
     PORT: '0',
+    RELAY_DB: ':memory:',
     OPENAI_API_KEY: 'test',
   })
   const local = globalThis.fetch

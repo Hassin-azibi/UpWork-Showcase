@@ -1,13 +1,21 @@
 # UpWork Showcase
 
-Six independent business demos built with JavaScript and Node.js. All examples use synthetic data.
+Six independent business applications built with JavaScript and Node.js.
+
+### Live applications
+
+- [Relay workspace](https://hassin-azibi.github.io/UpWork-Showcase/relay-support-auditor/public/workspace.html) — Import policies, use optional MiniLM search and save a cited review.
+- [Invoice review](https://hassin-azibi.github.io/UpWork-Showcase/invoice-reconciliation/) — Read PDFs and scans, check amounts and export CSV.
+- [Visual product search](https://hassin-azibi.github.io/UpWork-Showcase/visual-product-search/) — Compare photos with MobileNet and build a shortlist.
+
+The public apps use browser storage. Models and document readers download on demand. Use sample data. The authenticated Relay server requires separate hosting.
 
 | Project                                           | What it does                                                                  |
 | ------------------------------------------------- | ----------------------------------------------------------------------------- |
 | [Relay support auditor](relay-support-auditor/)   | Review synthetic support tickets with role-scoped policy search and coaching. |
 | [Invoice reconciliation](invoice-reconciliation/) | Check vendor invoices for duplicate IDs and totals above the purchase order.  |
 | [Studio receptionist](studio-receptionist/)       | Route visitor requests and reserve a sample consultation slot.                |
-| [Visual product search](visual-product-search/)   | Find chairs by swatch color and budget.                                       |
+| [Visual product search](visual-product-search/)   | Rank products by image similarity, keywords or color within a budget.         |
 | [Competitor pricing](competitor-pricing/)         | Compare the latest two prices for each store against your listing.            |
 | [Inventory forecasting](inventory-forecasting/)   | Estimate demand over a supplier lead time and calculate a restock quantity.   |
 

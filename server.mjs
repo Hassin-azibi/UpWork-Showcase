@@ -20,7 +20,16 @@ const files = new Map()
 for (const [index, dir] of folders.entries()) {
   for (const name of index
     ? ['index.html', 'app.mjs', 'logic.mjs']
-    : ['index.html', 'style.css', 'ui.mjs', 'core.mjs']) {
+    : [
+        'index.html',
+        'style.css',
+        'ui.mjs',
+        'core.mjs',
+        'workspace.html',
+        'workspace.mjs',
+        'workspace.css',
+        'review.mjs',
+      ]) {
     const path = '/' + dir + '/' + name
     files.set(path, readFileSync(new URL('.' + path, import.meta.url)))
   }
