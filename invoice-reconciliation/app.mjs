@@ -22,7 +22,7 @@ $('example').onclick = () => {
   status('Sample document loaded')
   parse()
 }
-async function read(file) {
+export async function read(file) {
   if (file.size > 10 * 1024 * 1024)
     throw Error('Please choose a file under 10 MB.')
   if (/\.txt$/i.test(file.name)) return [await file.text(), 'Text file']

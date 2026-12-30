@@ -8,7 +8,7 @@ const photos = [
   '1783148732648-67279886facd',
   '1798012333898-bfea5d01bdbb',
 ]
-const catalog = [
+export const catalog = [
   ['Arc', 98, 'Light wood · curved back', [200, 166, 120]],
   ['Cloud', 112, 'White shell · wooden legs', [235, 235, 235]],
   ['Olive', 139, 'Green · modern', [102, 117, 58]],
@@ -56,14 +56,17 @@ async function loadModel() {
     )
   return window.mobilenet.load({ version: 2, alpha: 1 })
 }
-async function image(src) {
+export async function initModel() {
+  model ??= await loadModel()
+}
+export async function image(src) {
   const img = new Image()
   img.crossOrigin = 'anonymous'
   img.src = src
   await img.decode()
   return img
 }
-async function vector(src) {
+export async function vector(src) {
   if (cache.has(src)) return cache.get(src)
   const img = await image(src)
   const features = model.infer(img, true)

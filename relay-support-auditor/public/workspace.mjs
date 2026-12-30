@@ -163,7 +163,7 @@ $('add').onclick = () => {
     $('notice').textContent = e.message
   }
 }
-async function embed(text) {
+export async function embed(text) {
   if (memory.has(text)) return memory.get(text)
   if (!encoder) {
     const { pipeline, env } = await import(
