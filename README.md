@@ -8,7 +8,21 @@ Six independent business applications built with JavaScript and Node.js.
 - [Invoice review](https://hassin-azibi.github.io/UpWork-Showcase/invoice-reconciliation/) — Read PDFs and scans, check amounts and export CSV.
 - [Visual product search](https://hassin-azibi.github.io/UpWork-Showcase/visual-product-search/) — Compare photos with MobileNet and build a shortlist.
 
+- [Studio receptionist](https://hassin-azibi.github.io/UpWork-Showcase/studio-receptionist/) — Route requests, reserve time slots and view intent scores.
+- [Competitor pricing](https://hassin-azibi.github.io/UpWork-Showcase/competitor-pricing/) — Match product variants, review pricing history and flag undercutting.
+- [Inventory forecast](https://hassin-azibi.github.io/UpWork-Showcase/inventory-forecasting/) — Simulate replenishment and stockouts with a regression model.
+
 The public apps use browser storage. Models and document readers download on demand. Use sample data. The authenticated Relay server requires separate hosting.
+
+### [Cloud training run](https://github.com/Hassin-azibi/UpWork-Showcase/actions/runs/52827815981)
+
+| Model                                                                                              | Evaluation data                               | Result                               |
+| -------------------------------------------------------------------------------------------------- | --------------------------------------------- | ------------------------------------ |
+| [Intent routing](https://hassin-azibi.github.io/UpWork-Showcase/studio-receptionist/#metrics)      | 32 written messages                           | 30 correct, 93.9% macro F1           |
+| [Product matching](https://hassin-azibi.github.io/UpWork-Showcase/competitor-pricing/#metrics)     | 36 written pairs across six held-out families | 78.3% precision, 100% recall         |
+| [Demand regression](https://hassin-azibi.github.io/UpWork-Showcase/inventory-forecasting/#metrics) | 168 simulated future observations             | 5.04 units MAE vs 6.55 for last week |
+
+These are small demonstration benchmarks. To reproduce them, dispatch the Train portfolio models workflow. Download showcase-models and copy each named JSON file to the corresponding project as model.json. Review results before publishing. The browser loads fitted parameters and performs inference. No local training is required.
 
 | Project                                           | What it does                                                                  |
 | ------------------------------------------------- | ----------------------------------------------------------------------------- |

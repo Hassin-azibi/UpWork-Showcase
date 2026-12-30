@@ -19,7 +19,12 @@ const titles = [
 const files = new Map()
 for (const [index, dir] of folders.entries()) {
   for (const name of index
-    ? ['index.html', 'app.mjs', 'logic.mjs']
+    ? [
+        'index.html',
+        'app.mjs',
+        'logic.mjs',
+        ...(index >= 3 ? ['model.json', 'model.mjs'] : []),
+      ]
     : [
         'index.html',
         'style.css',
@@ -54,11 +59,13 @@ createServer((req, res) => {
   }
   res.setHeader(
     'Content-Type',
-    path.endsWith('.mjs')
-      ? 'text/javascript'
-      : path.endsWith('.css')
-        ? 'text/css'
-        : 'text/html; charset=utf-8',
+    path.endsWith('.json')
+      ? 'application/json'
+      : path.endsWith('.mjs')
+        ? 'text/javascript'
+        : path.endsWith('.css')
+          ? 'text/css'
+          : 'text/html; charset=utf-8',
   )
   res.end(file)
 }).listen(3000, '127.0.0.1', () => console.log('Open http://localhost:3000'))

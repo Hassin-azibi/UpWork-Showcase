@@ -1,0 +1,321 @@
+{
+  "model": {
+    "weights": [
+      0.8228033340618297,
+      2.788120928976097,
+      0.9394487155150026,
+      -5.829044478028661,
+      -6.400203271935236,
+      -0.39228362949743883
+    ],
+    "trainingPairs": 96
+  },
+  "metrics": {
+    "matrix": [
+      [
+        13,
+        5
+      ],
+      [
+        0,
+        18
+      ]
+    ],
+    "precision": 0.782608695652174,
+    "recall": 1,
+    "f1": 0.8780487804878049,
+    "total": 36,
+    "pairs": [
+      {
+        "a": "Orion Buds 3 Pro",
+        "b": "Orion Pro Buds 3",
+        "expected": true,
+        "score": 0.9846033565584736,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Orion Buds 3 Pro",
+        "b": "Buds 3 Pro by Orion",
+        "expected": true,
+        "score": 0.9818852654410049,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Orion Buds 3 Pro",
+        "b": "Orion Buds 3 Pro wireless",
+        "expected": true,
+        "score": 0.9581431129494287,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Orion Buds 3 Pro",
+        "b": "Orion Buds 3",
+        "expected": false,
+        "score": 0.04328419023805675,
+        "decision": "Different",
+        "reason": "Variant differs"
+      },
+      {
+        "a": "Orion Buds 3 Pro",
+        "b": "Orion Buds 2 Pro",
+        "expected": false,
+        "score": 0.058074282001115946,
+        "decision": "Different",
+        "reason": "Number or unit differs"
+      },
+      {
+        "a": "Orion Buds 3 Pro",
+        "b": "Orion Case 3 Pro",
+        "expected": false,
+        "score": 0.929111242254481,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Luna Water 500ml",
+        "b": "Luna water 500 ml",
+        "expected": true,
+        "score": 0.9846033565584736,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Luna Water 500ml",
+        "b": "Water 500ml Luna",
+        "expected": true,
+        "score": 0.9895471524081663,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Luna Water 500ml",
+        "b": "Luna 500ml mineral water",
+        "expected": true,
+        "score": 0.9568817173446261,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Luna Water 500ml",
+        "b": "Luna Water 750ml",
+        "expected": false,
+        "score": 0.03104455861244388,
+        "decision": "Different",
+        "reason": "Number or unit differs"
+      },
+      {
+        "a": "Luna Water 500ml",
+        "b": "Luna Water 500ml 6 pack",
+        "expected": false,
+        "score": 0.06759718114337855,
+        "decision": "Different",
+        "reason": "Number or unit differs"
+      },
+      {
+        "a": "Luna Water 500ml",
+        "b": "Luna Soap 500ml",
+        "expected": false,
+        "score": 0.908404242616099,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Atlas Watch 42mm black",
+        "b": "Atlas black Watch 42 mm",
+        "expected": true,
+        "score": 0.9846033565584736,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Atlas Watch 42mm black",
+        "b": "Watch Atlas 42mm Black",
+        "expected": true,
+        "score": 0.9895471524081663,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Atlas Watch 42mm black",
+        "b": "Atlas Watch 42mm black strap included",
+        "expected": true,
+        "score": 0.9429972462352231,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Atlas Watch 42mm black",
+        "b": "Atlas Watch 42mm blue",
+        "expected": false,
+        "score": 0.023690888560470313,
+        "decision": "Different",
+        "reason": "Variant differs"
+      },
+      {
+        "a": "Atlas Watch 42mm black",
+        "b": "Atlas Watch 44mm black",
+        "expected": false,
+        "score": 0.0441391736493344,
+        "decision": "Different",
+        "reason": "Number or unit differs"
+      },
+      {
+        "a": "Atlas Watch 42mm black",
+        "b": "Atlas Band 42mm black",
+        "expected": false,
+        "score": 0.9359270074826986,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Terra Beans 1kg",
+        "b": "Terra beans 1 kg",
+        "expected": true,
+        "score": 0.9846033565584736,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Terra Beans 1kg",
+        "b": "Beans Terra 1kg",
+        "expected": true,
+        "score": 0.9895471524081663,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Terra Beans 1kg",
+        "b": "Terra roasted beans 1kg",
+        "expected": true,
+        "score": 0.9556221512197267,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Terra Beans 1kg",
+        "b": "Terra Beans 2kg",
+        "expected": false,
+        "score": 0.03557538263808087,
+        "decision": "Different",
+        "reason": "Number or unit differs"
+      },
+      {
+        "a": "Terra Beans 1kg",
+        "b": "Terra Rice 1kg",
+        "expected": false,
+        "score": 0.9039680381291344,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Terra Beans 1kg",
+        "b": "Terra Beans 500g",
+        "expected": false,
+        "score": 0.0329848701556092,
+        "decision": "Different",
+        "reason": "Number or unit differs"
+      },
+      {
+        "a": "Comet Phone 9 128GB",
+        "b": "Comet 9 Phone 128 GB",
+        "expected": true,
+        "score": 0.9846033565584736,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Comet Phone 9 128GB",
+        "b": "Phone 9 128GB Comet",
+        "expected": true,
+        "score": 0.9895471524081663,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Comet Phone 9 128GB",
+        "b": "Comet Phone 9 128GB unlocked",
+        "expected": true,
+        "score": 0.9617527477310693,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Comet Phone 9 128GB",
+        "b": "Comet Phone 9 256GB",
+        "expected": false,
+        "score": 0.03711446134322915,
+        "decision": "Different",
+        "reason": "Number or unit differs"
+      },
+      {
+        "a": "Comet Phone 9 128GB",
+        "b": "Comet Phone 9 128GB Mini",
+        "expected": false,
+        "score": 0.04877434002444375,
+        "decision": "Different",
+        "reason": "Variant differs"
+      },
+      {
+        "a": "Comet Phone 9 128GB",
+        "b": "Comet Phone 8 128GB",
+        "expected": false,
+        "score": 0.058074282001115946,
+        "decision": "Different",
+        "reason": "Number or unit differs"
+      },
+      {
+        "a": "Mira Desk Lamp 40W",
+        "b": "Mira 40W Desk Lamp",
+        "expected": true,
+        "score": 0.9846033565584736,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Mira Desk Lamp 40W",
+        "b": "Desk Lamp 40 W Mira",
+        "expected": true,
+        "score": 0.9895471524081663,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Mira Desk Lamp 40W",
+        "b": "Mira desk light 40w",
+        "expected": true,
+        "score": 0.929111242254481,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Mira Desk Lamp 40W",
+        "b": "Mira Lamp 60W",
+        "expected": false,
+        "score": 0.02159309521159572,
+        "decision": "Different",
+        "reason": "Number or unit differs"
+      },
+      {
+        "a": "Mira Desk Lamp 40W",
+        "b": "Mira Floor Lamp 40W",
+        "expected": false,
+        "score": 0.929111242254481,
+        "decision": "Match",
+        "reason": "Compare name overlap"
+      },
+      {
+        "a": "Mira Desk Lamp 40W",
+        "b": "Mira Desk Lamp 40W white",
+        "expected": false,
+        "score": 0.04387379405975019,
+        "decision": "Different",
+        "reason": "Variant differs"
+      }
+    ]
+  },
+  "run": "52827815981",
+  "source": "5723eea2155397396f38ac188d7df63c436487b3"
+}

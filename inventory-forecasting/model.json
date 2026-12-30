@@ -1,0 +1,1200 @@
+{
+  "model": {
+    "weights": [
+      1.0152551337345517,
+      0.28566037030976577,
+      0.1314612449429431,
+      0.17781289144182716,
+      0.25394156548713304,
+      -0.07838197206452133,
+      0.02065547640086608
+    ],
+    "trainingDays": 420
+  },
+  "metrics": {
+    "total": 168,
+    "mae": 5.0413206060925075,
+    "rmse": 6.836436611227046,
+    "baseline": 6.5476190476190474,
+    "rows": [
+      {
+        "sku": "Espresso",
+        "day": 169,
+        "actual": 21,
+        "estimate": 34.59634691897465,
+        "baseline": 25
+      },
+      {
+        "sku": "Espresso",
+        "day": 170,
+        "actual": 26,
+        "estimate": 34.754625817344184,
+        "baseline": 28
+      },
+      {
+        "sku": "Espresso",
+        "day": 171,
+        "actual": 40,
+        "estimate": 36.02659508770341,
+        "baseline": 39
+      },
+      {
+        "sku": "Espresso",
+        "day": 172,
+        "actual": 37,
+        "estimate": 37.62110047589966,
+        "baseline": 39
+      },
+      {
+        "sku": "Espresso",
+        "day": 173,
+        "actual": 43,
+        "estimate": 37.69102416339723,
+        "baseline": 36
+      },
+      {
+        "sku": "Espresso",
+        "day": 174,
+        "actual": 50,
+        "estimate": 55.71376636701588,
+        "baseline": 60
+      },
+      {
+        "sku": "Espresso",
+        "day": 175,
+        "actual": 42,
+        "estimate": 49.42840413846383,
+        "baseline": 59
+      },
+      {
+        "sku": "Espresso",
+        "day": 176,
+        "actual": 36,
+        "estimate": 36.496658515716696,
+        "baseline": 21
+      },
+      {
+        "sku": "Espresso",
+        "day": 177,
+        "actual": 22,
+        "estimate": 32.82428663353278,
+        "baseline": 26
+      },
+      {
+        "sku": "Espresso",
+        "day": 178,
+        "actual": 46,
+        "estimate": 39.237051740862455,
+        "baseline": 40
+      },
+      {
+        "sku": "Espresso",
+        "day": 179,
+        "actual": 33,
+        "estimate": 36.12256136500137,
+        "baseline": 37
+      },
+      {
+        "sku": "Espresso",
+        "day": 180,
+        "actual": 43,
+        "estimate": 40.96713655779879,
+        "baseline": 43
+      },
+      {
+        "sku": "Espresso",
+        "day": 181,
+        "actual": 55,
+        "estimate": 54.07019446263513,
+        "baseline": 50
+      },
+      {
+        "sku": "Espresso",
+        "day": 182,
+        "actual": 48,
+        "estimate": 49.03763452257745,
+        "baseline": 42
+      },
+      {
+        "sku": "Espresso",
+        "day": 183,
+        "actual": 26,
+        "estimate": 35.53540296159845,
+        "baseline": 36
+      },
+      {
+        "sku": "Espresso",
+        "day": 184,
+        "actual": 34,
+        "estimate": 29.238718730744743,
+        "baseline": 22
+      },
+      {
+        "sku": "Espresso",
+        "day": 185,
+        "actual": 42,
+        "estimate": 39.414830834473086,
+        "baseline": 46
+      },
+      {
+        "sku": "Espresso",
+        "day": 186,
+        "actual": 40,
+        "estimate": 36.92159311412111,
+        "baseline": 33
+      },
+      {
+        "sku": "Espresso",
+        "day": 187,
+        "actual": 46,
+        "estimate": 42.177983123835936,
+        "baseline": 43
+      },
+      {
+        "sku": "Espresso",
+        "day": 188,
+        "actual": 66,
+        "estimate": 55.72775690091238,
+        "baseline": 55
+      },
+      {
+        "sku": "Espresso",
+        "day": 189,
+        "actual": 52,
+        "estimate": 49.07684236143908,
+        "baseline": 48
+      },
+      {
+        "sku": "Espresso",
+        "day": 190,
+        "actual": 38,
+        "estimate": 29.18972771484229,
+        "baseline": 26
+      },
+      {
+        "sku": "Espresso",
+        "day": 191,
+        "actual": 34,
+        "estimate": 30.59570743006196,
+        "baseline": 34
+      },
+      {
+        "sku": "Espresso",
+        "day": 192,
+        "actual": 31,
+        "estimate": 41.60979879278597,
+        "baseline": 42
+      },
+      {
+        "sku": "Espresso",
+        "day": 193,
+        "actual": 41,
+        "estimate": 38.93742720096506,
+        "baseline": 40
+      },
+      {
+        "sku": "Espresso",
+        "day": 194,
+        "actual": 43,
+        "estimate": 42.367937122529725,
+        "baseline": 46
+      },
+      {
+        "sku": "Espresso",
+        "day": 195,
+        "actual": 56,
+        "estimate": 57.136509086969134,
+        "baseline": 66
+      },
+      {
+        "sku": "Espresso",
+        "day": 196,
+        "actual": 56,
+        "estimate": 51.090300876664685,
+        "baseline": 52
+      },
+      {
+        "sku": "Espresso",
+        "day": 197,
+        "actual": 36,
+        "estimate": 33.5395527020055,
+        "baseline": 38
+      },
+      {
+        "sku": "Espresso",
+        "day": 198,
+        "actual": 35,
+        "estimate": 32.02778980921063,
+        "baseline": 34
+      },
+      {
+        "sku": "Espresso",
+        "day": 199,
+        "actual": 36,
+        "estimate": 40.01551906567023,
+        "baseline": 31
+      },
+      {
+        "sku": "Espresso",
+        "day": 200,
+        "actual": 44,
+        "estimate": 39.4560199619058,
+        "baseline": 41
+      },
+      {
+        "sku": "Espresso",
+        "day": 201,
+        "actual": 45,
+        "estimate": 44.1291535892153,
+        "baseline": 43
+      },
+      {
+        "sku": "Espresso",
+        "day": 202,
+        "actual": 58,
+        "estimate": 54.41412555568367,
+        "baseline": 56
+      },
+      {
+        "sku": "Espresso",
+        "day": 203,
+        "actual": 45,
+        "estimate": 49.29507445325436,
+        "baseline": 56
+      },
+      {
+        "sku": "Espresso",
+        "day": 204,
+        "actual": 21,
+        "estimate": 36.19830746353995,
+        "baseline": 36
+      },
+      {
+        "sku": "Espresso",
+        "day": 205,
+        "actual": 32,
+        "estimate": 33.02895128683097,
+        "baseline": 35
+      },
+      {
+        "sku": "Espresso",
+        "day": 206,
+        "actual": 52,
+        "estimate": 40.39502467915488,
+        "baseline": 36
+      },
+      {
+        "sku": "Espresso",
+        "day": 207,
+        "actual": 41,
+        "estimate": 40.59476906884214,
+        "baseline": 44
+      },
+      {
+        "sku": "Espresso",
+        "day": 208,
+        "actual": 58,
+        "estimate": 44.82127485949625,
+        "baseline": 45
+      },
+      {
+        "sku": "Espresso",
+        "day": 209,
+        "actual": 55,
+        "estimate": 56.9780664093857,
+        "baseline": 58
+      },
+      {
+        "sku": "Espresso",
+        "day": 210,
+        "actual": 55,
+        "estimate": 49.29263287575029,
+        "baseline": 45
+      },
+      {
+        "sku": "Espresso",
+        "day": 211,
+        "actual": 39,
+        "estimate": 31.439544269400024,
+        "baseline": 21
+      },
+      {
+        "sku": "Espresso",
+        "day": 212,
+        "actual": 33,
+        "estimate": 34.95164924326387,
+        "baseline": 32
+      },
+      {
+        "sku": "Espresso",
+        "day": 213,
+        "actual": 29,
+        "estimate": 42.29980952715994,
+        "baseline": 52
+      },
+      {
+        "sku": "Espresso",
+        "day": 214,
+        "actual": 42,
+        "estimate": 41.98461052332119,
+        "baseline": 41
+      },
+      {
+        "sku": "Espresso",
+        "day": 215,
+        "actual": 44,
+        "estimate": 48.779467436503154,
+        "baseline": 58
+      },
+      {
+        "sku": "Espresso",
+        "day": 216,
+        "actual": 63,
+        "estimate": 57.45038497708701,
+        "baseline": 55
+      },
+      {
+        "sku": "Espresso",
+        "day": 217,
+        "actual": 53,
+        "estimate": 52.29855768595498,
+        "baseline": 55
+      },
+      {
+        "sku": "Espresso",
+        "day": 218,
+        "actual": 60,
+        "estimate": 37.59264266013209,
+        "baseline": 39
+      },
+      {
+        "sku": "Espresso",
+        "day": 219,
+        "actual": 39,
+        "estimate": 36.20295104884361,
+        "baseline": 33
+      },
+      {
+        "sku": "Espresso",
+        "day": 220,
+        "actual": 33,
+        "estimate": 37.09589833344209,
+        "baseline": 29
+      },
+      {
+        "sku": "Espresso",
+        "day": 221,
+        "actual": 46,
+        "estimate": 42.840444291259224,
+        "baseline": 42
+      },
+      {
+        "sku": "Espresso",
+        "day": 222,
+        "actual": 47,
+        "estimate": 46.47190203197636,
+        "baseline": 44
+      },
+      {
+        "sku": "Espresso",
+        "day": 223,
+        "actual": 72,
+        "estimate": 56.88844589879339,
+        "baseline": 63
+      },
+      {
+        "sku": "Espresso",
+        "day": 224,
+        "actual": 53,
+        "estimate": 52.11310285335971,
+        "baseline": 53
+      },
+      {
+        "sku": "Matcha",
+        "day": 169,
+        "actual": 15,
+        "estimate": 15.624906295741802,
+        "baseline": 18
+      },
+      {
+        "sku": "Matcha",
+        "day": 170,
+        "actual": 12,
+        "estimate": 18.513895632442033,
+        "baseline": 17
+      },
+      {
+        "sku": "Matcha",
+        "day": 171,
+        "actual": 19,
+        "estimate": 17.094020696737644,
+        "baseline": 18
+      },
+      {
+        "sku": "Matcha",
+        "day": 172,
+        "actual": 19,
+        "estimate": 17.962642188798917,
+        "baseline": 18
+      },
+      {
+        "sku": "Matcha",
+        "day": 173,
+        "actual": 20,
+        "estimate": 23.02080055864705,
+        "baseline": 26
+      },
+      {
+        "sku": "Matcha",
+        "day": 174,
+        "actual": 29,
+        "estimate": 25.192113027948594,
+        "baseline": 28
+      },
+      {
+        "sku": "Matcha",
+        "day": 175,
+        "actual": 26,
+        "estimate": 24.55938222601389,
+        "baseline": 24
+      },
+      {
+        "sku": "Matcha",
+        "day": 176,
+        "actual": 17,
+        "estimate": 17.00188119797617,
+        "baseline": 15
+      },
+      {
+        "sku": "Matcha",
+        "day": 177,
+        "actual": 10,
+        "estimate": 15.659496760218715,
+        "baseline": 12
+      },
+      {
+        "sku": "Matcha",
+        "day": 178,
+        "actual": 26,
+        "estimate": 17.72860250842915,
+        "baseline": 19
+      },
+      {
+        "sku": "Matcha",
+        "day": 179,
+        "actual": 19,
+        "estimate": 18.733587333713324,
+        "baseline": 19
+      },
+      {
+        "sku": "Matcha",
+        "day": 180,
+        "actual": 19,
+        "estimate": 21.561033167125508,
+        "baseline": 20
+      },
+      {
+        "sku": "Matcha",
+        "day": 181,
+        "actual": 30,
+        "estimate": 26.63346232449101,
+        "baseline": 29
+      },
+      {
+        "sku": "Matcha",
+        "day": 182,
+        "actual": 24,
+        "estimate": 25.201069279871092,
+        "baseline": 26
+      },
+      {
+        "sku": "Matcha",
+        "day": 183,
+        "actual": 14,
+        "estimate": 16.48233595252083,
+        "baseline": 17
+      },
+      {
+        "sku": "Matcha",
+        "day": 184,
+        "actual": 17,
+        "estimate": 13.290973403319185,
+        "baseline": 10
+      },
+      {
+        "sku": "Matcha",
+        "day": 185,
+        "actual": 15,
+        "estimate": 21.133328153714803,
+        "baseline": 26
+      },
+      {
+        "sku": "Matcha",
+        "day": 186,
+        "actual": 20,
+        "estimate": 19.704716308305724,
+        "baseline": 19
+      },
+      {
+        "sku": "Matcha",
+        "day": 187,
+        "actual": 17,
+        "estimate": 21.482557854795807,
+        "baseline": 19
+      },
+      {
+        "sku": "Matcha",
+        "day": 188,
+        "actual": 30,
+        "estimate": 26.938581786201407,
+        "baseline": 30
+      },
+      {
+        "sku": "Matcha",
+        "day": 189,
+        "actual": 24,
+        "estimate": 24.001759949341547,
+        "baseline": 24
+      },
+      {
+        "sku": "Matcha",
+        "day": 190,
+        "actual": 20,
+        "estimate": 16.992828087090558,
+        "baseline": 14
+      },
+      {
+        "sku": "Matcha",
+        "day": 191,
+        "actual": 16,
+        "estimate": 15.930284877788354,
+        "baseline": 17
+      },
+      {
+        "sku": "Matcha",
+        "day": 192,
+        "actual": 19,
+        "estimate": 19.091115864502605,
+        "baseline": 15
+      },
+      {
+        "sku": "Matcha",
+        "day": 193,
+        "actual": 19,
+        "estimate": 19.423582456314577,
+        "baseline": 20
+      },
+      {
+        "sku": "Matcha",
+        "day": 194,
+        "actual": 24,
+        "estimate": 20.80487482984285,
+        "baseline": 17
+      },
+      {
+        "sku": "Matcha",
+        "day": 195,
+        "actual": 24,
+        "estimate": 28.055050726892272,
+        "baseline": 30
+      },
+      {
+        "sku": "Matcha",
+        "day": 196,
+        "actual": 29,
+        "estimate": 24.15440571754329,
+        "baseline": 24
+      },
+      {
+        "sku": "Matcha",
+        "day": 197,
+        "actual": 21,
+        "estimate": 17.825594666837844,
+        "baseline": 20
+      },
+      {
+        "sku": "Matcha",
+        "day": 198,
+        "actual": 14,
+        "estimate": 14.971361560443865,
+        "baseline": 16
+      },
+      {
+        "sku": "Matcha",
+        "day": 199,
+        "actual": 17,
+        "estimate": 20.108266787562556,
+        "baseline": 19
+      },
+      {
+        "sku": "Matcha",
+        "day": 200,
+        "actual": 22,
+        "estimate": 19.712539029301517,
+        "baseline": 19
+      },
+      {
+        "sku": "Matcha",
+        "day": 201,
+        "actual": 17,
+        "estimate": 20.970056607854605,
+        "baseline": 24
+      },
+      {
+        "sku": "Matcha",
+        "day": 202,
+        "actual": 30,
+        "estimate": 27.10007648114583,
+        "baseline": 24
+      },
+      {
+        "sku": "Matcha",
+        "day": 203,
+        "actual": 28,
+        "estimate": 25.905445074976072,
+        "baseline": 29
+      },
+      {
+        "sku": "Matcha",
+        "day": 204,
+        "actual": 15,
+        "estimate": 19.157876210473827,
+        "baseline": 21
+      },
+      {
+        "sku": "Matcha",
+        "day": 205,
+        "actual": 14,
+        "estimate": 15.228677020695253,
+        "baseline": 14
+      },
+      {
+        "sku": "Matcha",
+        "day": 206,
+        "actual": 18,
+        "estimate": 20.062140214943838,
+        "baseline": 17
+      },
+      {
+        "sku": "Matcha",
+        "day": 207,
+        "actual": 20,
+        "estimate": 20.65612575125134,
+        "baseline": 22
+      },
+      {
+        "sku": "Matcha",
+        "day": 208,
+        "actual": 31,
+        "estimate": 19.42983903588864,
+        "baseline": 17
+      },
+      {
+        "sku": "Matcha",
+        "day": 209,
+        "actual": 26,
+        "estimate": 28.069859194123644,
+        "baseline": 30
+      },
+      {
+        "sku": "Matcha",
+        "day": 210,
+        "actual": 27,
+        "estimate": 25.874941285059325,
+        "baseline": 28
+      },
+      {
+        "sku": "Matcha",
+        "day": 211,
+        "actual": 11,
+        "estimate": 17.814982711024285,
+        "baseline": 15
+      },
+      {
+        "sku": "Matcha",
+        "day": 212,
+        "actual": 16,
+        "estimate": 16.338088449287582,
+        "baseline": 14
+      },
+      {
+        "sku": "Matcha",
+        "day": 213,
+        "actual": 15,
+        "estimate": 17.868319444436803,
+        "baseline": 18
+      },
+      {
+        "sku": "Matcha",
+        "day": 214,
+        "actual": 17,
+        "estimate": 20.419971982406665,
+        "baseline": 20
+      },
+      {
+        "sku": "Matcha",
+        "day": 215,
+        "actual": 21,
+        "estimate": 23.04133149777062,
+        "baseline": 31
+      },
+      {
+        "sku": "Matcha",
+        "day": 216,
+        "actual": 29,
+        "estimate": 26.986175323361902,
+        "baseline": 26
+      },
+      {
+        "sku": "Matcha",
+        "day": 217,
+        "actual": 24,
+        "estimate": 26.3686081932804,
+        "baseline": 27
+      },
+      {
+        "sku": "Matcha",
+        "day": 218,
+        "actual": 17,
+        "estimate": 17.580476866728773,
+        "baseline": 11
+      },
+      {
+        "sku": "Matcha",
+        "day": 219,
+        "actual": 14,
+        "estimate": 16.39264830956832,
+        "baseline": 16
+      },
+      {
+        "sku": "Matcha",
+        "day": 220,
+        "actual": 16,
+        "estimate": 17.946463987963124,
+        "baseline": 15
+      },
+      {
+        "sku": "Matcha",
+        "day": 221,
+        "actual": 15,
+        "estimate": 19.63472414961241,
+        "baseline": 17
+      },
+      {
+        "sku": "Matcha",
+        "day": 222,
+        "actual": 26,
+        "estimate": 22.572058021359243,
+        "baseline": 21
+      },
+      {
+        "sku": "Matcha",
+        "day": 223,
+        "actual": 25,
+        "estimate": 26.35497213707152,
+        "baseline": 29
+      },
+      {
+        "sku": "Matcha",
+        "day": 224,
+        "actual": 24,
+        "estimate": 26.11725608575797,
+        "baseline": 24
+      },
+      {
+        "sku": "Cold brew",
+        "day": 169,
+        "actual": 25,
+        "estimate": 26.288065281998232,
+        "baseline": 28
+      },
+      {
+        "sku": "Cold brew",
+        "day": 170,
+        "actual": 29,
+        "estimate": 25.096337896986473,
+        "baseline": 18
+      },
+      {
+        "sku": "Cold brew",
+        "day": 171,
+        "actual": 33,
+        "estimate": 29.663342166624282,
+        "baseline": 42
+      },
+      {
+        "sku": "Cold brew",
+        "day": 172,
+        "actual": 28,
+        "estimate": 31.5511985470444,
+        "baseline": 34
+      },
+      {
+        "sku": "Cold brew",
+        "day": 173,
+        "actual": 44,
+        "estimate": 38.49253625837963,
+        "baseline": 40
+      },
+      {
+        "sku": "Cold brew",
+        "day": 174,
+        "actual": 47,
+        "estimate": 47.57515636519595,
+        "baseline": 36
+      },
+      {
+        "sku": "Cold brew",
+        "day": 175,
+        "actual": 45,
+        "estimate": 48.1101338891677,
+        "baseline": 56
+      },
+      {
+        "sku": "Cold brew",
+        "day": 176,
+        "actual": 15,
+        "estimate": 26.133831903761955,
+        "baseline": 25
+      },
+      {
+        "sku": "Cold brew",
+        "day": 177,
+        "actual": 33,
+        "estimate": 26.77670413633752,
+        "baseline": 29
+      },
+      {
+        "sku": "Cold brew",
+        "day": 178,
+        "actual": 20,
+        "estimate": 29.72733831907776,
+        "baseline": 33
+      },
+      {
+        "sku": "Cold brew",
+        "day": 179,
+        "actual": 43,
+        "estimate": 29.402429850695547,
+        "baseline": 28
+      },
+      {
+        "sku": "Cold brew",
+        "day": 180,
+        "actual": 33,
+        "estimate": 36.73143188342249,
+        "baseline": 44
+      },
+      {
+        "sku": "Cold brew",
+        "day": 181,
+        "actual": 36,
+        "estimate": 48.73509333793924,
+        "baseline": 47
+      },
+      {
+        "sku": "Cold brew",
+        "day": 182,
+        "actual": 37,
+        "estimate": 45.35991668930305,
+        "baseline": 45
+      },
+      {
+        "sku": "Cold brew",
+        "day": 183,
+        "actual": 18,
+        "estimate": 22.12167589306679,
+        "baseline": 15
+      },
+      {
+        "sku": "Cold brew",
+        "day": 184,
+        "actual": 24,
+        "estimate": 28.02169675273591,
+        "baseline": 33
+      },
+      {
+        "sku": "Cold brew",
+        "day": 185,
+        "actual": 34,
+        "estimate": 29.567626503922554,
+        "baseline": 20
+      },
+      {
+        "sku": "Cold brew",
+        "day": 186,
+        "actual": 37,
+        "estimate": 36.34092695574682,
+        "baseline": 43
+      },
+      {
+        "sku": "Cold brew",
+        "day": 187,
+        "actual": 36,
+        "estimate": 34.33047415453015,
+        "baseline": 33
+      },
+      {
+        "sku": "Cold brew",
+        "day": 188,
+        "actual": 39,
+        "estimate": 42.20858955771815,
+        "baseline": 36
+      },
+      {
+        "sku": "Cold brew",
+        "day": 189,
+        "actual": 50,
+        "estimate": 43.422272555848934,
+        "baseline": 37
+      },
+      {
+        "sku": "Cold brew",
+        "day": 190,
+        "actual": 30,
+        "estimate": 24.20313588069562,
+        "baseline": 18
+      },
+      {
+        "sku": "Cold brew",
+        "day": 191,
+        "actual": 33,
+        "estimate": 25.982316885886018,
+        "baseline": 24
+      },
+      {
+        "sku": "Cold brew",
+        "day": 192,
+        "actual": 37,
+        "estimate": 33.776503855338355,
+        "baseline": 34
+      },
+      {
+        "sku": "Cold brew",
+        "day": 193,
+        "actual": 44,
+        "estimate": 35.200153041546464,
+        "baseline": 37
+      },
+      {
+        "sku": "Cold brew",
+        "day": 194,
+        "actual": 39,
+        "estimate": 37.8697238714566,
+        "baseline": 36
+      },
+      {
+        "sku": "Cold brew",
+        "day": 195,
+        "actual": 46,
+        "estimate": 38.75724668437749,
+        "baseline": 39
+      },
+      {
+        "sku": "Cold brew",
+        "day": 196,
+        "actual": 30,
+        "estimate": 46.83751992693228,
+        "baseline": 50
+      },
+      {
+        "sku": "Cold brew",
+        "day": 197,
+        "actual": 12,
+        "estimate": 25.509551675800683,
+        "baseline": 30
+      },
+      {
+        "sku": "Cold brew",
+        "day": 198,
+        "actual": 13,
+        "estimate": 31.541762394387803,
+        "baseline": 33
+      },
+      {
+        "sku": "Cold brew",
+        "day": 199,
+        "actual": 38,
+        "estimate": 33.02341941513029,
+        "baseline": 37
+      },
+      {
+        "sku": "Cold brew",
+        "day": 200,
+        "actual": 19,
+        "estimate": 38.33597342555146,
+        "baseline": 44
+      },
+      {
+        "sku": "Cold brew",
+        "day": 201,
+        "actual": 31,
+        "estimate": 39.32659019582646,
+        "baseline": 39
+      },
+      {
+        "sku": "Cold brew",
+        "day": 202,
+        "actual": 34,
+        "estimate": 43.100882763134315,
+        "baseline": 46
+      },
+      {
+        "sku": "Cold brew",
+        "day": 203,
+        "actual": 40,
+        "estimate": 39.87781010407049,
+        "baseline": 30
+      },
+      {
+        "sku": "Cold brew",
+        "day": 204,
+        "actual": 39,
+        "estimate": 20.65628801594933,
+        "baseline": 12
+      },
+      {
+        "sku": "Cold brew",
+        "day": 205,
+        "actual": 17,
+        "estimate": 26.17886520110388,
+        "baseline": 13
+      },
+      {
+        "sku": "Cold brew",
+        "day": 206,
+        "actual": 25,
+        "estimate": 31.994661608114463,
+        "baseline": 38
+      },
+      {
+        "sku": "Cold brew",
+        "day": 207,
+        "actual": 23,
+        "estimate": 34.00790805714673,
+        "baseline": 19
+      },
+      {
+        "sku": "Cold brew",
+        "day": 208,
+        "actual": 31,
+        "estimate": 33.55089079974804,
+        "baseline": 31
+      },
+      {
+        "sku": "Cold brew",
+        "day": 209,
+        "actual": 41,
+        "estimate": 36.43906244514777,
+        "baseline": 34
+      },
+      {
+        "sku": "Cold brew",
+        "day": 210,
+        "actual": 36,
+        "estimate": 38.0579862179344,
+        "baseline": 40
+      },
+      {
+        "sku": "Cold brew",
+        "day": 211,
+        "actual": 10,
+        "estimate": 27.2404080161669,
+        "baseline": 39
+      },
+      {
+        "sku": "Cold brew",
+        "day": 212,
+        "actual": 24,
+        "estimate": 23.556138022290956,
+        "baseline": 17
+      },
+      {
+        "sku": "Cold brew",
+        "day": 213,
+        "actual": 13,
+        "estimate": 32.38377383420089,
+        "baseline": 25
+      },
+      {
+        "sku": "Cold brew",
+        "day": 214,
+        "actual": 20,
+        "estimate": 31.21683929980879,
+        "baseline": 23
+      },
+      {
+        "sku": "Cold brew",
+        "day": 215,
+        "actual": 43,
+        "estimate": 33.99249282314074,
+        "baseline": 31
+      },
+      {
+        "sku": "Cold brew",
+        "day": 216,
+        "actual": 32,
+        "estimate": 39.30496777239789,
+        "baseline": 41
+      },
+      {
+        "sku": "Cold brew",
+        "day": 217,
+        "actual": 39,
+        "estimate": 38.87609651082894,
+        "baseline": 36
+      },
+      {
+        "sku": "Cold brew",
+        "day": 218,
+        "actual": 29,
+        "estimate": 22.978946871189475,
+        "baseline": 10
+      },
+      {
+        "sku": "Cold brew",
+        "day": 219,
+        "actual": 31,
+        "estimate": 24.057943299740337,
+        "baseline": 24
+      },
+      {
+        "sku": "Cold brew",
+        "day": 220,
+        "actual": 31,
+        "estimate": 27.601942989861367,
+        "baseline": 13
+      },
+      {
+        "sku": "Cold brew",
+        "day": 221,
+        "actual": 25,
+        "estimate": 27.54020204056996,
+        "baseline": 20
+      },
+      {
+        "sku": "Cold brew",
+        "day": 222,
+        "actual": 48,
+        "estimate": 35.95408716087402,
+        "baseline": 43
+      },
+      {
+        "sku": "Cold brew",
+        "day": 223,
+        "actual": 41,
+        "estimate": 36.876089386490435,
+        "baseline": 32
+      },
+      {
+        "sku": "Cold brew",
+        "day": 224,
+        "actual": 45,
+        "estimate": 35.04296091138792,
+        "baseline": 39
+      }
+    ]
+  },
+  "run": "52827815981",
+  "source": "5723eea2155397396f38ac188d7df63c436487b3"
+}
