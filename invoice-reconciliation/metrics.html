@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Model metrics • Fieldwork</title>
+    <link rel="stylesheet" href="metrics.css" />
+  </head>
+  <body>
+    <header>
+      <span>◈ Fieldwork　<small>MODEL METRICS</small></span
+      ><a href="./">← Open workspace</a>
+    </header>
+    <h1>Invoice extraction</h1>
+    <p>English Tesseract OCR + field rules · 18 synthetic scans · 6 vendors</p>
+    <div id="stats"></div>
+    <main>
+      <section>
+        <h2>Complete invoices by scan type</h2>
+        <div id="bars"></div>
+      </section>
+      <section>
+        <h2>How to read this result</h2>
+        <p>
+          Each scan contains a vendor, an invoice ID, an amount and a PO amount.
+          A document passes only when all four extracted values match exactly.
+        </p>
+        <div class="note">
+          The small-type Mira Textiles scan lost the vendor name even with a 90%
+          OCR confidence score. Real invoices may use unfamiliar layouts,
+          languages and currencies.
+        </div>
+        <p id="calibration"></p>
+      </section>
+    </main>
+    <details>
+      <summary>Inspect evaluation examples</summary>
+      <button id="toggle">Show errors only</button>
+      <div id="cases"></div>
+    </details>
+    <footer>
+      Cloud evaluation　/　<a id="run">GitHub Actions ↗</a>　/　<a
+        href="benchmark.json"
+        download
+        >Download predictions</a
+      >　/　Pretrained weights unchanged
+    </footer>
+    <script type="module" src="./metrics.mjs"></script>
+  </body>
+</html>

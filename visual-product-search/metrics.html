@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Model metrics • Fieldwork</title>
+    <link rel="stylesheet" href="metrics.css" />
+  </head>
+  <body>
+    <header>
+      <span>◈ Fieldwork　<small>MODEL METRICS</small></span
+      ><a href="./">← Open workspace</a>
+    </header>
+    <h1>Image retrieval</h1>
+    <p>
+      MobileNet V2 · 20 altered photos · 4 source products · 6 catalog
+      candidates
+    </p>
+    <div id="stats"></div>
+    <main>
+      <section>
+        <h2>Original ranked first by image change</h2>
+        <div id="bars"></div>
+      </section>
+      <section>
+        <h2>How to read this result</h2>
+        <p>
+          Each query is a transformed catalog photo. Cosine similarity ranks the
+          six original images. The expected product is the source image.
+        </p>
+        <div class="note">
+          The same source photos appear in the catalog. This checks recognition
+          after image changes. It cannot establish how shoppers rate
+          alternatives or how the model performs on new products.
+        </div>
+        <p id="calibration"></p>
+      </section>
+    </main>
+    <details>
+      <summary>Inspect evaluation examples</summary>
+      <button id="toggle">Show errors only</button>
+      <div id="cases"></div>
+    </details>
+    <footer>
+      Cloud evaluation　/　<a id="run">GitHub Actions ↗</a>　/　<a
+        href="benchmark.json"
+        download
+        >Download predictions</a
+      >　/　Pretrained weights unchanged
+    </footer>
+    <script type="module" src="./metrics.mjs"></script>
+  </body>
+</html>

@@ -1,0 +1,283 @@
+{
+  "run": "52831626756",
+  "source": "508a84816c0529b64bf4e8a667d7adbc260f42a3",
+  "cutoff": 0.7008692677870031,
+  "metrics": {
+    "correct": 20,
+    "total": 20,
+    "flagged": 7,
+    "top3": 20
+  },
+  "rows": [
+    {
+      "sample": "Arc / Crop",
+      "group": "Crop",
+      "expected": "Arc",
+      "actual": "Arc",
+      "score": 0.8056421817991847,
+      "top3": true,
+      "dev": true
+    },
+    {
+      "sample": "Arc / Dim light",
+      "group": "Dim light",
+      "expected": "Arc",
+      "actual": "Arc",
+      "score": 0.8626002593787268,
+      "top3": true,
+      "dev": true
+    },
+    {
+      "sample": "Arc / Grayscale",
+      "group": "Grayscale",
+      "expected": "Arc",
+      "actual": "Arc",
+      "score": 0.8425815000256976,
+      "top3": true,
+      "dev": true
+    },
+    {
+      "sample": "Arc / Mirror",
+      "group": "Mirror",
+      "expected": "Arc",
+      "actual": "Arc",
+      "score": 0.9045433724390817,
+      "top3": true,
+      "dev": true
+    },
+    {
+      "sample": "Arc / Detail",
+      "group": "Detail",
+      "expected": "Arc",
+      "actual": "Arc",
+      "score": 0.6288337571875516,
+      "top3": true,
+      "dev": true
+    },
+    {
+      "sample": "Cloud / Crop",
+      "group": "Crop",
+      "expected": "Cloud",
+      "actual": "Cloud",
+      "score": 0.7008692677870031,
+      "top3": true,
+      "dev": true
+    },
+    {
+      "sample": "Cloud / Dim light",
+      "group": "Dim light",
+      "expected": "Cloud",
+      "actual": "Cloud",
+      "score": 0.8917637400512443,
+      "top3": true,
+      "dev": true
+    },
+    {
+      "sample": "Cloud / Grayscale",
+      "group": "Grayscale",
+      "expected": "Cloud",
+      "actual": "Cloud",
+      "score": 0.8862409902491392,
+      "top3": true,
+      "dev": true
+    },
+    {
+      "sample": "Cloud / Mirror",
+      "group": "Mirror",
+      "expected": "Cloud",
+      "actual": "Cloud",
+      "score": 0.9362580673176958,
+      "top3": true,
+      "dev": true
+    },
+    {
+      "sample": "Cloud / Detail",
+      "group": "Detail",
+      "expected": "Cloud",
+      "actual": "Olive",
+      "score": 0.3356472219145837,
+      "top3": true,
+      "dev": true
+    },
+    {
+      "sample": "Olive / Crop",
+      "group": "Crop",
+      "expected": "Olive",
+      "actual": "Olive",
+      "score": 0.7710645346751963,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Olive / Dim light",
+      "group": "Dim light",
+      "expected": "Olive",
+      "actual": "Olive",
+      "score": 0.822725468087997,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Olive / Grayscale",
+      "group": "Grayscale",
+      "expected": "Olive",
+      "actual": "Olive",
+      "score": 0.8289835952515979,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Olive / Mirror",
+      "group": "Mirror",
+      "expected": "Olive",
+      "actual": "Olive",
+      "score": 0.8555637038412367,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Olive / Detail",
+      "group": "Detail",
+      "expected": "Olive",
+      "actual": "Olive",
+      "score": 0.6183374720818524,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Dune / Crop",
+      "group": "Crop",
+      "expected": "Dune",
+      "actual": "Dune",
+      "score": 0.7040482013927418,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Dune / Dim light",
+      "group": "Dim light",
+      "expected": "Dune",
+      "actual": "Dune",
+      "score": 0.7953306282160022,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Dune / Grayscale",
+      "group": "Grayscale",
+      "expected": "Dune",
+      "actual": "Dune",
+      "score": 0.8015395575078059,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Dune / Mirror",
+      "group": "Mirror",
+      "expected": "Dune",
+      "actual": "Dune",
+      "score": 0.8866412177616317,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Dune / Detail",
+      "group": "Detail",
+      "expected": "Dune",
+      "actual": "Dune",
+      "score": 0.5412443177292703,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Saffron / Crop",
+      "group": "Crop",
+      "expected": "Saffron",
+      "actual": "Saffron",
+      "score": 0.7357976292659065,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Saffron / Dim light",
+      "group": "Dim light",
+      "expected": "Saffron",
+      "actual": "Saffron",
+      "score": 0.7847496798175436,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Saffron / Grayscale",
+      "group": "Grayscale",
+      "expected": "Saffron",
+      "actual": "Saffron",
+      "score": 0.6830098746060951,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Saffron / Mirror",
+      "group": "Mirror",
+      "expected": "Saffron",
+      "actual": "Saffron",
+      "score": 0.8334159463871867,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Saffron / Detail",
+      "group": "Detail",
+      "expected": "Saffron",
+      "actual": "Saffron",
+      "score": 0.4817319079385732,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Ember / Crop",
+      "group": "Crop",
+      "expected": "Ember",
+      "actual": "Ember",
+      "score": 0.7003383452510387,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Ember / Dim light",
+      "group": "Dim light",
+      "expected": "Ember",
+      "actual": "Ember",
+      "score": 0.7364543296841777,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Ember / Grayscale",
+      "group": "Grayscale",
+      "expected": "Ember",
+      "actual": "Ember",
+      "score": 0.6967862683261176,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Ember / Mirror",
+      "group": "Mirror",
+      "expected": "Ember",
+      "actual": "Ember",
+      "score": 0.7861307130623431,
+      "top3": true,
+      "dev": false
+    },
+    {
+      "sample": "Ember / Detail",
+      "group": "Detail",
+      "expected": "Ember",
+      "actual": "Ember",
+      "score": 0.6325900988224666,
+      "top3": true,
+      "dev": false
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "run": "52831626756",
+  "source": "508a84816c0529b64bf4e8a667d7adbc260f42a3",
+  "cutoff": 0.3546586351003712,
+  "metrics": {
+    "correct": 21,
+    "total": 25,
+    "flagged": 13,
+    "top3": 21
+  },
+  "rows": [
+    {
+      "sample": "I need a refund for a return",
+      "group": "Returns",
+      "expected": "RET-14",
+      "actual": "RET-14",
+      "top3": true,
+      "score": 0.3948596574840553,
+      "dev": true
+    },
+    {
+      "sample": "Do I need a receipt for a refund",
+      "group": "Returns",
+      "expected": "RET-14",
+      "actual": "RET-14",
+      "top3": true,
+      "score": 0.3784621863577395,
+      "dev": true
+    },
+    {
+      "sample": "When can I get a refund after purchase",
+      "group": "Returns",
+      "expected": "RET-14",
+      "actual": "RET-14",
+      "top3": true,
+      "score": 0.5617380259394901,
+      "dev": true
+    },
+    {
+      "sample": "Can I return my order two weeks later",
+      "group": "Returns",
+      "expected": "RET-14",
+      "actual": "RET-14",
+      "top3": true,
+      "score": 0.3109278355280813,
+      "dev": false
+    },
+    {
+      "sample": "I want my money back but lost my receipt",
+      "group": "Returns",
+      "expected": "RET-14",
+      "actual": "RET-14",
+      "top3": true,
+      "score": 0.34468205958685477,
+      "dev": false
+    },
+    {
+      "sample": "How long is the refund window",
+      "group": "Returns",
+      "expected": "RET-14",
+      "actual": "RET-14",
+      "top3": true,
+      "score": 0.43336168142014,
+      "dev": false
+    },
+    {
+      "sample": "Do I need proof of payment",
+      "group": "Returns",
+      "expected": "RET-14",
+      "actual": "RET-14",
+      "top3": true,
+      "score": 0.3928656327162682,
+      "dev": false
+    },
+    {
+      "sample": "Can a return be paid immediately",
+      "group": "Returns",
+      "expected": "RET-14",
+      "actual": "RET-14",
+      "top3": true,
+      "score": 0.3408891836699324,
+      "dev": false
+    },
+    {
+      "sample": "Who approves high refunds",
+      "group": "Approval",
+      "expected": "FIN-02",
+      "actual": "FIN-02",
+      "top3": true,
+      "score": 0.3603371405825275,
+      "dev": true
+    },
+    {
+      "sample": "Finance signoff threshold",
+      "group": "Approval",
+      "expected": "FIN-02",
+      "actual": "FIN-02",
+      "top3": true,
+      "score": 0.2737383107497531,
+      "dev": true
+    },
+    {
+      "sample": "Can I authorize a refund of $300",
+      "group": "Approval",
+      "expected": "FIN-02",
+      "actual": "FIN-02",
+      "top3": true,
+      "score": 0.42588992799696496,
+      "dev": true
+    },
+    {
+      "sample": "Refund of 250 dollars needs whose permission",
+      "group": "Approval",
+      "expected": "FIN-02",
+      "actual": "FIN-02",
+      "top3": true,
+      "score": 0.42723047525464963,
+      "dev": false
+    },
+    {
+      "sample": "Do large reimbursements need approval",
+      "group": "Approval",
+      "expected": "FIN-02",
+      "actual": "FIN-02",
+      "top3": true,
+      "score": 0.37321169722350056,
+      "dev": false
+    },
+    {
+      "sample": "Does finance have to release this refund",
+      "group": "Approval",
+      "expected": "FIN-02",
+      "actual": "FIN-02",
+      "top3": true,
+      "score": 0.610488985937381,
+      "dev": false
+    },
+    {
+      "sample": "Who signs off on a $450 credit",
+      "group": "Approval",
+      "expected": "FIN-02",
+      "actual": "No match",
+      "top3": false,
+      "score": 0,
+      "dev": false
+    },
+    {
+      "sample": "Escalation for refunds above 200",
+      "group": "Approval",
+      "expected": "FIN-02",
+      "actual": "FIN-02",
+      "top3": true,
+      "score": 0.5070964149452192,
+      "dev": false
+    },
+    {
+      "sample": "Missing delivery for four days",
+      "group": "Shipping",
+      "expected": "SHP-03",
+      "actual": "SHP-03",
+      "top3": true,
+      "score": 0.5356509512709569,
+      "dev": true
+    },
+    {
+      "sample": "How to open a carrier investigation",
+      "group": "Shipping",
+      "expected": "SHP-03",
+      "actual": "SHP-03",
+      "top3": true,
+      "score": 0.5829124821503532,
+      "dev": true
+    },
+    {
+      "sample": "Parcel never arrived",
+      "group": "Shipping",
+      "expected": "SHP-03",
+      "actual": "SHP-03",
+      "top3": true,
+      "score": 0.2342764309921458,
+      "dev": true
+    },
+    {
+      "sample": "My package is overdue by five days",
+      "group": "Shipping",
+      "expected": "SHP-03",
+      "actual": "SHP-03",
+      "top3": true,
+      "score": 0.2910092298880142,
+      "dev": false
+    },
+    {
+      "sample": "How many days before investigating a lost parcel",
+      "group": "Shipping",
+      "expected": "SHP-03",
+      "actual": "SHP-03",
+      "top3": true,
+      "score": 0.44816545888642867,
+      "dev": false
+    },
+    {
+      "sample": "When do we contact the carrier",
+      "group": "Shipping",
+      "expected": "SHP-03",
+      "actual": "SHP-03",
+      "top3": true,
+      "score": 0.3763026225879716,
+      "dev": false
+    },
+    {
+      "sample": "Order says delivered but nothing here",
+      "group": "Shipping",
+      "expected": "SHP-03",
+      "actual": "No match",
+      "top3": false,
+      "score": 0,
+      "dev": false
+    },
+    {
+      "sample": "A delivery has been missing since Monday",
+      "group": "Shipping",
+      "expected": "SHP-03",
+      "actual": "SHP-03",
+      "top3": true,
+      "score": 0.44227802142879347,
+      "dev": false
+    },
+    {
+      "sample": "How to reset my password",
+      "group": "Security",
+      "expected": "SEC-01",
+      "actual": "SEC-01",
+      "top3": true,
+      "score": 0.5408632063687735,
+      "dev": true
+    },
+    {
+      "sample": "Do you ask for credentials",
+      "group": "Security",
+      "expected": "SEC-01",
+      "actual": "SEC-01",
+      "top3": true,
+      "score": 0.4635208637050278,
+      "dev": true
+    },
+    {
+      "sample": "Can I share my password",
+      "group": "Security",
+      "expected": "SEC-01",
+      "actual": "SEC-01",
+      "top3": true,
+      "score": 0.3546586351003712,
+      "dev": true
+    },
+    {
+      "sample": "Please send a password reset email",
+      "group": "Security",
+      "expected": "SEC-01",
+      "actual": "SEC-01",
+      "top3": true,
+      "score": 0.5786222763134294,
+      "dev": false
+    },
+    {
+      "sample": "I cannot sign in anymore",
+      "group": "Security",
+      "expected": "SEC-01",
+      "actual": "SEC-01",
+      "top3": true,
+      "score": 0.2717401601402997,
+      "dev": false
+    },
+    {
+      "sample": "Do you need my login details",
+      "group": "Security",
+      "expected": "SEC-01",
+      "actual": "No match",
+      "top3": false,
+      "score": 0,
+      "dev": false
+    },
+    {
+      "sample": "My password is forgotten",
+      "group": "Security",
+      "expected": "SEC-01",
+      "actual": "SEC-01",
+      "top3": true,
+      "score": 0.4365703282776441,
+      "dev": false
+    },
+    {
+      "sample": "How do I get back into my account",
+      "group": "Security",
+      "expected": "SEC-01",
+      "actual": "SEC-01",
+      "top3": true,
+      "score": 0.305692510067305,
+      "dev": false
+    },
+    {
+      "sample": "Where is tracking",
+      "group": "Tracking",
+      "expected": "SHP-01",
+      "actual": "SHP-01",
+      "top3": true,
+      "score": 0.387928584674207,
+      "dev": true
+    },
+    {
+      "sample": "Find the tracking email",
+      "group": "Tracking",
+      "expected": "SHP-01",
+      "actual": "SHP-01",
+      "top3": true,
+      "score": 0.53020978582756,
+      "dev": true
+    },
+    {
+      "sample": "Can I follow my parcel",
+      "group": "Tracking",
+      "expected": "SHP-01",
+      "actual": "SHP-01",
+      "top3": true,
+      "score": 0.26063953127564543,
+      "dev": true
+    },
+    {
+      "sample": "Where do I find the shipment link",
+      "group": "Tracking",
+      "expected": "SHP-01",
+      "actual": "SHP-01",
+      "top3": true,
+      "score": 0.3202495135560047,
+      "dev": false
+    },
+    {
+      "sample": "How can I track this order",
+      "group": "Tracking",
+      "expected": "SHP-01",
+      "actual": "SHP-01",
+      "top3": true,
+      "score": 0.284188210736408,
+      "dev": false
+    },
+    {
+      "sample": "Which email contains my tracking code",
+      "group": "Tracking",
+      "expected": "SHP-01",
+      "actual": "SHP-01",
+      "top3": true,
+      "score": 0.4799681563873739,
+      "dev": false
+    },
+    {
+      "sample": "Where can I check shipping progress",
+      "group": "Tracking",
+      "expected": "SHP-01",
+      "actual": "SHP-01",
+      "top3": true,
+      "score": 0.3297755346928227,
+      "dev": false
+    },
+    {
+      "sample": "How do I see my package location",
+      "group": "Tracking",
+      "expected": "SHP-01",
+      "actual": "No match",
+      "top3": false,
+      "score": 0,
+      "dev": false
+    }
+  ]
+}

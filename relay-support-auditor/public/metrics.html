@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Model metrics • Fieldwork</title>
+    <link rel="stylesheet" href="metrics.css" />
+  </head>
+  <body>
+    <header>
+      <span>◈ Fieldwork　<small>MODEL METRICS</small></span
+      ><a href="workspace.html">← Open workspace</a>
+    </header>
+    <h1>Policy retrieval</h1>
+    <p>MiniLM + keyword search · 25 written questions · 5 policies</p>
+    <div id="stats"></div>
+    <main>
+      <section>
+        <h2>First choice by policy</h2>
+        <div id="bars"></div>
+      </section>
+      <section>
+        <h2>How to read this result</h2>
+        <p>
+          Each question has one intended policy. The score combines semantic
+          similarity and keyword overlap. The correct policy ranked first 21
+          times.
+        </p>
+        <div class="note">
+          Four requests returned no evidence, including a question about a $450
+          credit. This benchmark covers retrieval only. Coaching and permissions
+          require separate evaluation.
+        </div>
+        <p id="calibration"></p>
+      </section>
+    </main>
+    <details>
+      <summary>Inspect evaluation examples</summary>
+      <button id="toggle">Show errors only</button>
+      <div id="cases"></div>
+    </details>
+    <footer>
+      Cloud evaluation　/　<a id="run">GitHub Actions ↗</a>　/　<a
+        href="benchmark.json"
+        download
+        >Download predictions</a
+      >　/　Pretrained weights unchanged
+    </footer>
+    <script type="module" src="./metrics.mjs"></script>
+  </body>
+</html>

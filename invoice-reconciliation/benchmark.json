@@ -1,0 +1,433 @@
+{
+  "run": "52831626756",
+  "source": "508a84816c0529b64bf4e8a667d7adbc260f42a3",
+  "cutoff": 0.88,
+  "metrics": {
+    "correct": 17,
+    "total": 18,
+    "flagged": 2,
+    "fieldHits": 71
+  },
+  "rows": [
+    {
+      "sample": "Harbor Supply / Clean",
+      "group": "Clean",
+      "expected": "Harbor Supply | AB-12340 | 142.50 | 140.00",
+      "actual": "Harbor Supply | AB-12340 | 142.50 | 140.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.94,
+      "dev": true
+    },
+    {
+      "sample": "Harbor Supply / Small type",
+      "group": "Small type",
+      "expected": "Harbor Supply | AB-12341 | 165.50 | 161.00",
+      "actual": "Harbor Supply | AB-12341 | 165.50 | 161.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.88,
+      "dev": true
+    },
+    {
+      "sample": "Harbor Supply / Angled",
+      "group": "Angled",
+      "expected": "Harbor Supply | AB-12342 | 188.50 | 182.00",
+      "actual": "Harbor Supply | AB-12342 | 188.50 | 182.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.91,
+      "dev": true
+    },
+    {
+      "sample": "Delta Studio / Clean",
+      "group": "Clean",
+      "expected": "Delta Studio | AB-12343 | 211.50 | 203.00",
+      "actual": "Delta Studio | AB-12343 | 211.50 | 203.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.95,
+      "dev": true
+    },
+    {
+      "sample": "Delta Studio / Small type",
+      "group": "Small type",
+      "expected": "Delta Studio | AB-12344 | 234.50 | 224.00",
+      "actual": "Delta Studio | AB-12344 | 234.50 | 224.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.88,
+      "dev": true
+    },
+    {
+      "sample": "Delta Studio / Angled",
+      "group": "Angled",
+      "expected": "Delta Studio | AB-12345 | 257.50 | 245.00",
+      "actual": "Delta Studio | AB-12345 | 257.50 | 245.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.92,
+      "dev": true
+    },
+    {
+      "sample": "Apex Paper / Clean",
+      "group": "Clean",
+      "expected": "Apex Paper | AB-12346 | 280.50 | 266.00",
+      "actual": "Apex Paper | AB-12346 | 280.50 | 266.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.94,
+      "dev": true
+    },
+    {
+      "sample": "Apex Paper / Small type",
+      "group": "Small type",
+      "expected": "Apex Paper | AB-12347 | 303.50 | 287.00",
+      "actual": "Apex Paper | AB-12347 | 303.50 | 287.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.87,
+      "dev": true
+    },
+    {
+      "sample": "Apex Paper / Angled",
+      "group": "Angled",
+      "expected": "Apex Paper | AB-12348 | 326.50 | 308.00",
+      "actual": "Apex Paper | AB-12348 | 326.50 | 308.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.94,
+      "dev": true
+    },
+    {
+      "sample": "Birch Design / Clean",
+      "group": "Clean",
+      "expected": "Birch Design | AB-12349 | 349.50 | 329.00",
+      "actual": "Birch Design | AB-12349 | 349.50 | 329.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.95,
+      "dev": true
+    },
+    {
+      "sample": "Birch Design / Small type",
+      "group": "Small type",
+      "expected": "Birch Design | AB-12350 | 372.50 | 350.00",
+      "actual": "Birch Design | AB-12350 | 372.50 | 350.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.9,
+      "dev": true
+    },
+    {
+      "sample": "Birch Design / Angled",
+      "group": "Angled",
+      "expected": "Birch Design | AB-12351 | 395.50 | 371.00",
+      "actual": "Birch Design | AB-12351 | 395.50 | 371.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.91,
+      "dev": true
+    },
+    {
+      "sample": "River Trading / Clean",
+      "group": "Clean",
+      "expected": "River Trading | AB-12352 | 418.50 | 392.00",
+      "actual": "River Trading | AB-12352 | 418.50 | 392.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.94,
+      "dev": false
+    },
+    {
+      "sample": "River Trading / Small type",
+      "group": "Small type",
+      "expected": "River Trading | AB-12353 | 441.50 | 413.00",
+      "actual": "River Trading | AB-12353 | 441.50 | 413.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.84,
+      "dev": false
+    },
+    {
+      "sample": "River Trading / Angled",
+      "group": "Angled",
+      "expected": "River Trading | AB-12354 | 464.50 | 434.00",
+      "actual": "River Trading | AB-12354 | 464.50 | 434.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.94,
+      "dev": false
+    },
+    {
+      "sample": "Violet Systems / Clean",
+      "group": "Clean",
+      "expected": "Violet Systems | AB-12355 | 487.50 | 455.00",
+      "actual": "Violet Systems | AB-12355 | 487.50 | 455.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.95,
+      "dev": false
+    },
+    {
+      "sample": "Violet Systems / Small type",
+      "group": "Small type",
+      "expected": "Violet Systems | AB-12356 | 510.50 | 476.00",
+      "actual": "Violet Systems | AB-12356 | 510.50 | 476.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.88,
+      "dev": false
+    },
+    {
+      "sample": "Violet Systems / Angled",
+      "group": "Angled",
+      "expected": "Violet Systems | AB-12357 | 533.50 | 497.00",
+      "actual": "Violet Systems | AB-12357 | 533.50 | 497.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.93,
+      "dev": false
+    },
+    {
+      "sample": "Alpine Market / Clean",
+      "group": "Clean",
+      "expected": "Alpine Market | AB-12358 | 556.50 | 518.00",
+      "actual": "Alpine Market | AB-12358 | 556.50 | 518.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.94,
+      "dev": false
+    },
+    {
+      "sample": "Alpine Market / Small type",
+      "group": "Small type",
+      "expected": "Alpine Market | AB-12359 | 579.50 | 539.00",
+      "actual": "Alpine Market | AB-12359 | 579.50 | 539.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.84,
+      "dev": false
+    },
+    {
+      "sample": "Alpine Market / Angled",
+      "group": "Angled",
+      "expected": "Alpine Market | AB-12360 | 602.50 | 560.00",
+      "actual": "Alpine Market | AB-12360 | 602.50 | 560.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.94,
+      "dev": false
+    },
+    {
+      "sample": "Cedar Office / Clean",
+      "group": "Clean",
+      "expected": "Cedar Office | AB-12361 | 625.50 | 581.00",
+      "actual": "Cedar Office | AB-12361 | 625.50 | 581.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.95,
+      "dev": false
+    },
+    {
+      "sample": "Cedar Office / Small type",
+      "group": "Small type",
+      "expected": "Cedar Office | AB-12362 | 648.50 | 602.00",
+      "actual": "Cedar Office | AB-12362 | 648.50 | 602.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.92,
+      "dev": false
+    },
+    {
+      "sample": "Cedar Office / Angled",
+      "group": "Angled",
+      "expected": "Cedar Office | AB-12363 | 671.50 | 623.00",
+      "actual": "Cedar Office | AB-12363 | 671.50 | 623.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.93,
+      "dev": false
+    },
+    {
+      "sample": "Mira Textiles / Clean",
+      "group": "Clean",
+      "expected": "Mira Textiles | AB-12364 | 694.50 | 644.00",
+      "actual": "Mira Textiles | AB-12364 | 694.50 | 644.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.94,
+      "dev": false
+    },
+    {
+      "sample": "Mira Textiles / Small type",
+      "group": "Small type",
+      "expected": "Mira Textiles | AB-12365 | 717.50 | 665.00",
+      "actual": " | AB-12365 | 717.50 | 665.00",
+      "fields": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "score": 0.9,
+      "dev": false
+    },
+    {
+      "sample": "Mira Textiles / Angled",
+      "group": "Angled",
+      "expected": "Mira Textiles | AB-12366 | 740.50 | 686.00",
+      "actual": "Mira Textiles | AB-12366 | 740.50 | 686.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.94,
+      "dev": false
+    },
+    {
+      "sample": "North Point / Clean",
+      "group": "Clean",
+      "expected": "North Point | AB-12367 | 763.50 | 707.00",
+      "actual": "North Point | AB-12367 | 763.50 | 707.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.95,
+      "dev": false
+    },
+    {
+      "sample": "North Point / Small type",
+      "group": "Small type",
+      "expected": "North Point | AB-12368 | 786.50 | 728.00",
+      "actual": "North Point | AB-12368 | 786.50 | 728.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.9,
+      "dev": false
+    },
+    {
+      "sample": "North Point / Angled",
+      "group": "Angled",
+      "expected": "North Point | AB-12369 | 809.50 | 749.00",
+      "actual": "North Point | AB-12369 | 809.50 | 749.00",
+      "fields": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "score": 0.93,
+      "dev": false
+    }
+  ]
+}

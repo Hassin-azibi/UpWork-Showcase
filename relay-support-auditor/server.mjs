@@ -46,6 +46,10 @@ const assets = new Map([
     ],
   ],
   ['/workspace.css', ['text/css', read('workspace.css')]],
+  ['/metrics.html', ['text/html', read('metrics.html')]],
+  ['/metrics.mjs', ['text/javascript', read('metrics.mjs')]],
+  ['/metrics.css', ['text/css', read('metrics.css')]],
+  ['/benchmark.json', ['application/json', read('benchmark.json')]],
   ['/workspace.mjs', ['text/javascript', read('workspace.mjs')]],
   ['/review.mjs', ['text/javascript', read('review.mjs')]],
 ])

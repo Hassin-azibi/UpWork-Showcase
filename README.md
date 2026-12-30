@@ -14,6 +14,16 @@ Six independent business applications built with JavaScript and Node.js.
 
 The public apps use browser storage. Models and document readers download on demand. Use sample data. The authenticated Relay server requires separate hosting.
 
+### [Pretrained model evaluation](https://github.com/Hassin-azibi/UpWork-Showcase/actions/runs/52831626756)
+
+| Application                                                                                          | Evaluation data                           | Result                          |
+| ---------------------------------------------------------------------------------------------------- | ----------------------------------------- | ------------------------------- |
+| [Relay](https://hassin-azibi.github.io/UpWork-Showcase/relay-support-auditor/public/metrics.html)    | 25 written queries against five policies  | 21 first choices correct        |
+| [Invoice Review](https://hassin-azibi.github.io/UpWork-Showcase/invoice-reconciliation/metrics.html) | 18 simulated scans with four fields each  | 71 exact fields out of 72       |
+| [Visual search](https://hassin-azibi.github.io/UpWork-Showcase/visual-product-search/metrics.html)   | 20 transformations of four catalog images | 20 original images ranked first |
+
+Run the Evaluate pretrained models workflow to reproduce these browser benchmarks on GitHub Actions. Each project has a benchmark.mjs script and a benchmark.json file containing per-example outputs. The reference threshold uses the lower quartile of scores on separate examples. It does not change predictions. The pretrained weights remain fixed. These small benchmarks measure specific demo tasks and cannot establish client results.
+
 ### [Cloud training run](https://github.com/Hassin-azibi/UpWork-Showcase/actions/runs/52827815981)
 
 | Model                                                                                              | Evaluation data                               | Result                               |

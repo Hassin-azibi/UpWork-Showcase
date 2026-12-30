@@ -23,6 +23,9 @@ for (const [index, dir] of folders.entries()) {
         'index.html',
         'app.mjs',
         'logic.mjs',
+        ...(index < 3
+          ? ['metrics.html', 'metrics.css', 'metrics.mjs', 'benchmark.json']
+          : []),
         ...(index >= 3 ? ['model.json', 'model.mjs'] : []),
       ]
     : [
@@ -33,6 +36,10 @@ for (const [index, dir] of folders.entries()) {
         'workspace.html',
         'workspace.mjs',
         'workspace.css',
+        'metrics.html',
+        'metrics.css',
+        'metrics.mjs',
+        'benchmark.json',
         'review.mjs',
       ]) {
     const path = '/' + dir + '/' + name
